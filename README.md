@@ -1,5 +1,8 @@
 # Next.js + Supabase + Prisma Template
 
+[![CI](https://github.com/DimitriTedom/NEXTJS-SUPABASE-TAMPLATE/actions/workflows/ci.yml/badge.svg)](https://github.com/DimitriTedom/NEXTJS-SUPABASE-TAMPLATE/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/DimitriTedom/NEXTJS-SUPABASE-TAMPLATE)](LICENSE)
+
 A clean starter for:
 
 - Next.js (App Router)
